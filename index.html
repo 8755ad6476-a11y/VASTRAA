@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VASTRAA | Wear Your Identity</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">VASTRAA</div>
+  <div class="cart">🛒 <span id="cart">0</span></div>
+</header>
+
+<nav>
+  <button onclick="filter('All')">All</button>
+  <button onclick="filter('Men')">Men</button>
+  <button onclick="filter('Women')">Women</button>
+  <button onclick="filter('Kids')">Kids</button>
+</nav>
+
+<section class="hero">
+  <h2>MEGA SALE 🔥</h2>
+  <p>Free Delivery • Easy Returns • Secure Payment</p>
+</section>
+
+<section id="products" class="products"></section>
+
+<section class="checkout">
+<h3>Customer Details</h3>
+<input id="name" placeholder="Full Name">
+<input id="mobile" placeholder="Mobile Number">
+<textarea id="address" placeholder="Full Address"></textarea>
+<input id="pincode" placeholder="Pincode">
+<input id="city" placeholder="City">
+<input id="state" placeholder="State">
+<button onclick="sendOrder()">Submit Order</button>
+</section>
+
+<section class="policy">
+<h3>Delivery & Return Policy</h3>
+<p>🚚 Delivery: 3–5 days (Metro) | 5–7 days (Others)</p>
+<p>🔁 7 Days Easy Return on eligible products</p>
+<p>❌ Innerwear & Clearance Sale items are Non-Returnable</p>
+<p>💳 Secure Online Payments | COD Available</p>
+</section>
+
+<footer>
+© 2026 VASTRAA Fashion
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
